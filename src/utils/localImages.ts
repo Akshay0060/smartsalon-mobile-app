@@ -1,0 +1,17 @@
+export const LOCAL_IMAGES = {
+  HomeIcon: require('../assets/images/home.png'),
+  productIcon: require('../assets/images/gift.png'),
+  userIcon: require('../assets/images/user.png'),
+  backArrowIcon: require('../assets/images/back.png'),
+  searchIcon: require('../assets/images/searchicon.png'),
+  shoppingIcon: require('../assets/images/shopping-bag.png'),
+  shopbagIcon: require('../assets/images/shopbag.png'),
+  orderIcon: require('../assets/images/package.png'),
+  nextIcon: require('../assets/images/next.png'),
+  rupeeIcon: require('../assets/images/rupee.png'),
+  plusIcon: require('../assets/images/plus.png'),
+  minusIcon: require('../assets/images/minus.png'),
+  fireIcon: require('../assets/images/fireworks.png'),
+  shareIcon: require('../assets/images/share.png'),
+//   salonchainIcon: require('../assets/images/salonchain.jpg'),
+};

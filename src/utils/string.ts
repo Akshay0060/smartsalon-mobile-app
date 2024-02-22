@@ -1,0 +1,19 @@
+const STRING = {
+  resendOtp: 'resend otp',
+
+  KM: 'km',
+  Min: 'min',
+  mode: 'DRIVING',
+  terrain: 'terrain',
+  mapType: 'Map Type',
+  Standard: 'standard',
+  satellite: 'satellite',
+  showRoute: 'Show Route',
+  chooseMap: 'Choose on Map',
+  placeholder: 'Search Here',
+  currentLocation: 'Your Location',
+  enterSource: 'enter Source location',
+  enterDestination: 'enter destination location',
+  DistanceQuote: 'Fastest route now due to traffic conditions',
+};
+export { STRING };
