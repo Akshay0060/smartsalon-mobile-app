@@ -70,7 +70,7 @@ export default function Profile() {
     },
     {
       image: LOCAL_IMAGES.orderIcon,
-      heading: 'Orders',
+      heading: 'Order summery',
       subHeading: 'View Past orders',
       rigthArrow: LOCAL_IMAGES.nextIcon,
     },
